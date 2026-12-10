@@ -25,7 +25,7 @@ image: Visual Studio 2017
 environment:
   smallversion: 1.9
   NugetKey:
-    secure: vfUqq6W897iPKi8Ebhv6TPmXZBpB66HH+0amHTXvkxNelQeVsik94KfCnfm3iJCd
+    secure: gjaYwzle/3O1Yp+rJNeN5fMofN67xM4/IPRFg8QwP8vSsan7hcTbs9xHJQdnUT6I
 cache:
   - packages -> **\packages.config
 assembly_info:
